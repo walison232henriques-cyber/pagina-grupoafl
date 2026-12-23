@@ -25,7 +25,7 @@
         <img src="imagens/grupo-afl.webp" alt="Logo do Grupo AFL — Conhecimento, cuidado e inovação" width="1600" height="1600" />
       </div>
 
-      <nav aria-label="Links do Alexsandro Lima">
+      <nav id="lista-links" aria-label="Links do Alexsandro Lima">
         <a class="link-card card-books" href="https://dr.alexsandro.walisonhenriques.com.br" target="_top">
           <span class="brand-tile"><img src="imagens/capas-livros.jpg" alt="Capas dos três livros: Remédio sem Mistério, Interações Medicamentosas na Prática e Farmacologia Ilustrada" width="624" height="432" /></span>
           <span class="link-text">
@@ -79,10 +79,44 @@
           </span>
           <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
         </a>
+        <a class="link-card card-baby" href="https://ozzybaby.walisonhenriques.com.br/" target="_top">
+          <span class="brand-tile"><img src="imagens/ozzy-baby.jpeg" alt="Logo da Ozzy Baby" /></span>
+          <span class="link-text">
+            <span class="link-title">Ozzy Baby</span>
+            <span class="link-desc">Enxoval do bebê</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+        </a>
       </nav>
 
+      <p class="admin-linha"><button type="button" id="botao-admin" class="link-admin">Área do administrador</button></p>
+      <div id="painel-admin" hidden>
+        <div id="login-admin">
+          <h2>Área do administrador</h2>
+          <label>E-mail <input type="email" id="campo-email"></label>
+          <label>Senha <input type="password" id="campo-senha"></label>
+          <button type="button" id="botao-entrar" class="botao-admin">Entrar</button>
+          <p id="erro-login"></p>
+        </div>
+        <div id="form-admin" hidden>
+          <h2>Novo link</h2>
+          <label>Nome da loja * <input type="text" id="campo-nome" placeholder="Ex.: Ozzy Baby"></label>
+          <label>Descrição curta <input type="text" id="campo-descricao" placeholder="Ex.: Enxoval do bebê"></label>
+          <label>Link da loja * <input type="url" id="campo-link" placeholder="https://..."></label>
+          <label>Logo da loja (enviar imagem) <input type="file" id="campo-logo-arquivo" accept="image/*"></label>
+          <label>Ou link da logo <input type="url" id="campo-logo-url" placeholder="https://..."></label>
+          <button type="button" id="botao-salvar" class="botao-admin">Salvar link</button>
+          <button type="button" id="botao-sair" class="botao-admin">Sair</button>
+          <p id="msg-admin"></p>
+          <h3>Links cadastrados pelo painel</h3>
+          <div id="lista-admin"></div>
+        </div>
+      </div>
       <footer>@dr.alexsandro.limma</footer>
     </main>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
