@@ -15,6 +15,15 @@ const observador = new IntersectionObserver((entradas) => {
 elementos.forEach((el) => observador.observe(el));
 
 
+var firebaseConfig = {
+  apiKey: "AIzaSyAN8jM6CJgV52SpJuzl1Pw-2EifgAu6-M8",
+  authDomain: "minhas-vendas-668ae.firebaseapp.com",
+  projectId: "minhas-vendas-668ae",
+  storageBucket: "minhas-vendas-668ae.firebasestorage.app",
+  messagingSenderId: "72175547279",
+  appId: "1:72175547279:web:a1b1444e16da7769dad1fa",
+  measurementId: "G-L1PGSH53KR"
+};
 firebase.initializeApp(firebaseConfig);
 var dbLinks = firebase.firestore();
 function cartaoLink(dados){
